@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DocumentSaverApp/DocumentSaverApp.csproj" />
+  <Project Path="DocumentSaverLib/DocumentSaverLib.csproj" />
+</Solution>
